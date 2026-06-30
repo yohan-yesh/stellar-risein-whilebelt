@@ -1,0 +1,6 @@
+{
+  "name": "StellarFlow",
+  "description": "A high-fidelity dashboard and wallet companion for the Stellar Network, featuring portfolio tracking, asset swaps, live transaction history, performance analytics, and real-time network sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
